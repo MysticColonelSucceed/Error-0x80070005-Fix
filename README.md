@@ -14,17 +14,18 @@ Fix **error 0x80070005 access is denied** on Windows 10/11. This page includes a
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://uniyqdgpfhz.peltruno.top/)** |
+| **Direct link** | **[Install](https://fnnetbkbmwa.paradaan.com/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Download](https://uniyqdgpfhz.peltruno.top/)** in your browser
+1. Open **[Download](https://fnnetbkbmwa.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
+
 
 ## About
 
